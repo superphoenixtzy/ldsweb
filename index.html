@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f472b6">
+  <meta name="description" content="Temukan talent inspiratif dan kelas eksklusif di PINKTALENT.">
+  <meta property="og:title" content="PINKTALENT — Learn from your favorite talents">
+  <meta property="og:description" content="Temukan talent inspiratif dan kelas eksklusif di PINKTALENT.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/og-cover.png">
+  <meta property="og:url" content="/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>LadiesCam | VCSex Terpercaya</title>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="announcement">Temukan Talent Anda, Dan Kenikmatan Anda.</div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark"><i data-lucide="sparkles"></i></span><span>LadiesCam<span>Talent</span></span></a>
+    <nav class="desktop-nav"><a href="#home">Home</a><a href="#talents">Explore talents</a><a href="#classes">Classes</a></nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="historyBtn" title="Riwayat"><i data-lucide="receipt-text"></i></button>
+      <button class="btn btn-soft" id="authBtn">Login</button>
+      <button class="avatar-btn hidden" id="profileBtn" aria-label="Profile"><i data-lucide="user-round"></i></button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><i data-lucide="heart"></i> Temukan Kenikmatan Anda Saat Bertransaksi</span>
+        <h1>Vidio Call Sex<br><em>Privasi Terjaga Tanpa Terkena Biaya Tambahan.</em></h1>
+        <p>Temukan Wanita Sesuai Kriteria Anda, Dan Nikmati Denganya</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#talents">Explore talent<i data-lucide="arrow-up-right"></i></a><a class="text-link" href="#classes">Video Area<i data-lucide="arrow-right"></i></a></div>
+        <div class="hero-note"><span class="note-avatars"><b>A</b><b>N</b><b>K</b></span><span>Learn at your own pace, your own way.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-wrap"><img src="https://cdn.phototourl.com/anon/2026-12-17-a2f5f257-855d-4f41-828b-d42e517ab92d.png" alt="Talent portrait"></div>
+        <div class="floating-tag tag-top"><i data-lucide="flower-2"></i> Video Call Sex</div>
+        <div class="floating-tag tag-bottom"><i data-lucide="play-circle"></i> Private Video</div>
+        <div class="hero-sparkle">✳</div>
+      </div>
+    </section>
+
+    <section class="section" id="talents">
+      <div class="section-heading"><div><span class="eyebrow">Talent VCS Terpercaya & Amanah</span><h2>Cari Wanita Mu Disini Yuk!<span>.</span></h2><p>Wanita Cantik, Berbody Dan Lainya Explor Disini Ya!!!</p></div><a class="text-link" href="#talents">Explore all <i data-lucide="arrow-right"></i></a></div>
+      <div class="toolbar"><label class="searchbox"><i data-lucide="search"></i><input id="talentSearch" placeholder="Cari nama talent"></label><select id="categoryFilter"><option value="">Semua kategori</option></select></div>
+      <div class="talent-grid" id="talentGrid"><div class="loading-card"></div><div class="loading-card"></div><div class="loading-card"></div></div>
+    </section>
+
+    <section class="class-section" id="classes">
+      <div class="section-heading"><div><span class="eyebrow">Semua Produk</span><h2>Luangkan Waktu Anda<span>.</span></h2><p>Materi pilihan untuk membuka skill dan perspektif baru.</p></div></div>
+      <div class="class-grid" id="classGrid"><div class="loading-card"></div><div class="loading-card"></div><div class="loading-card"></div></div>
+    </section>
+
+    <section class="join-banner"><div><span class="eyebrow">Go Order!!</span><h2>Good Girl Talent</h2><p>Semua Talent Telah Ditest Oleh Admin Dan Terbukti Terpecaya.</p></div><a class="btn btn-white" href="#talents">Find your talent <i data-lucide="arrow-up-right"></i></a></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark"><i data-lucide="sparkles"></i></span><span>GOOD<span>TALENT</span></span></a><p>Cari Talent VCS impian mu!!</p><small>© <span id="year"></span> LaddyCam Talent Terpercaya.</small></footer>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose"><i data-lucide="x"></i></button><div id="modalContent"></div></section>
+  </div>
+  <div class="toast-region" id="toastRegion"></div>
+  <div id="routeOutlet" class="route-outlet hidden"></div>
+</body>
+</html>
